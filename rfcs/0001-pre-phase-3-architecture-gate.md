@@ -1,6 +1,6 @@
 # RFC 0001: Pre-Phase 3 Architecture Gate
 
-Status: proposed
+Status: accepted
 Date: 2026-05-25
 Phase: mid-planning, blocks Phase 3
 Related:
@@ -72,6 +72,9 @@ not have to infer precedence.
 ### Blocking Decisions
 
 The following RFCs are blocking for Phase 3:
+
+> "None of these below are explicitly approved in the acceptance of this RFC. However, further planning based on acceptance is acceptable practice."
+> Brandon Gottshall (Approval Authority) 
 
 | RFC | Blocking area |
 | --- | --- |
@@ -154,3 +157,4 @@ This RFC is accepted when:
 
 None. This RFC is procedural; technical open questions are owned by the
 subordinate RFCs.
+
