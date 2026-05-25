@@ -35,6 +35,12 @@ The project has completed planning through Phase 2:
 Phase 3 is intentionally not started. Phase 3 will be the first code phase and
 must create failing XCTest cases and WF harness artifacts before production code.
 
+## RFCs
+
+Mid-planning architectural decisions live in [rfcs/](rfcs/). Accepted RFCs
+supersede conflicting earlier planning text. Phase 3 is blocked until the
+pre-Phase 3 RFC gate is accepted and Phase 0-2 documents are patched to match.
+
 ## Hard Invariants
 
 - Patch-wrapper layout: subtree upstream, wrapper code separate.
@@ -50,4 +56,3 @@ This repo follows the WF testing rule in [AGENTS.md](AGENTS.md):
 
 > Regression tests prove the app still works as built. WF tests prove a
 > low-context user can actually use it.
-
